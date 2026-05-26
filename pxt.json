@@ -1,0 +1,13 @@
+{
+  "name": "camera",
+  "version": "0.0.1",
+  "description": "Camera extension for MakeCode Arcade (browser only)",
+  "dependencies": {
+    "device": "*"
+  },
+  "files": [
+    "main.ts",
+    "shims.d.ts"
+  ],
+  "public": true
+}
